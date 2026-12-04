@@ -1,1 +1,664 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/S.png"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="manifest" href="/manifest.json"/><title>Shiva's website</title><script defer="defer" src="/static/js/main.0ebb3284.js"></script><link href="/static/css/main.df6288a9.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shivanirudh S G — AI/ML Engineer</title>
+  <meta name="description" content="Shivanirudh S G is a data scientist at J.P. Morgan (M.Tech, IIIT Bangalore) building RAG and agentic GenAI systems, with a background in reinforcement learning and LLM tooling for healthcare — previously at Everwell and Mad Street Den.">
+  <link rel="canonical" href="https://shivanirudh.github.io/">
+  <meta name="author" content="Shivanirudh S G">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F3F2EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0C1410" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shivanirudh S G">
+  <meta property="og:title" content="Shivanirudh S G — AI/ML Engineer">
+  <meta property="og:description" content="Machine learning that has to work outside the notebook: RAG and GenAI systems, reinforcement learning and LLM tooling for healthcare.">
+  <meta property="og:url" content="https://shivanirudh.github.io/">
+  <meta property="og:image" content="https://shivanirudh.github.io/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shivanirudh S G — AI/ML Engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shivanirudh S G — AI/ML Engineer">
+  <meta name="twitter:description" content="Machine learning that has to work outside the notebook.">
+  <meta name="twitter:image" content="https://shivanirudh.github.io/assets/img/og.png">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/lora.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
+
+  <script>
+    /* Set the theme before first paint to avoid a flash. */
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shivanirudh S G",
+    "url": "https://shivanirudh.github.io/",
+    "image": "https://shivanirudh.github.io/assets/img/shiva.jpg",
+    "jobTitle": "Data Scientist",
+    "worksFor": { "@type": "Organization", "name": "J.P. Morgan Chase & Co." },
+    "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "International Institute of Information Technology, Bangalore" },
+      { "@type": "CollegeOrUniversity", "name": "SSN College of Engineering" }
+    ],
+    "sameAs": [
+      "https://github.com/Shivanirudh",
+      "https://www.linkedin.com/in/shivanirudh-s-g/",
+      "https://x.com/shivanirudh4"
+    ],
+    "knowsAbout": ["Machine learning", "Retrieval-augmented generation", "Reinforcement learning", "Natural language processing", "LLMs in healthcare"]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10-6.5a1 1 0 0 0 0-1.72l-10-6.5A1 1 0 0 0 8 5.5Z"/></symbol>
+      <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="currentColor"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h3.96V21H3V9.75Zm6.44 0h3.8v1.54h.05c.53-1 1.82-2.05 3.75-2.05 4.01 0 4.75 2.64 4.75 6.07V21h-3.96v-4.89c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21H9.44V9.75Z"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Shivanirudh S G — back to top">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16"/><path d="M31.49 50Q29.58 50 27.25 49.44Q24.91 48.89 23.04 47.69L23.09 49.64H19.72L20.19 38.48H22.99Q23.21 41.31 24.4 43.2Q25.58 45.08 27.52 46.02Q29.45 46.95 31.83 46.95Q33.65 46.95 35.11 46.3Q36.57 45.64 37.47 44.48Q38.37 43.31 38.44 41.84Q38.55 39.87 37.36 38.57Q36.17 37.26 34.31 36.34Q32.44 35.43 30.45 34.57Q27.63 33.36 25.31 31.89Q22.98 30.43 21.67 28.33Q20.37 26.23 20.52 23.16Q20.62 21.72 21.23 20.13Q21.85 18.54 23.17 17.15Q24.5 15.75 26.67 14.88Q28.83 14 31.99 14Q33.93 14 36.23 14.57Q38.53 15.13 40.21 16.41L40.17 14.36H43.53L42.96 25.61H40.21Q40.01 22.98 39.03 21.05Q38.04 19.11 36.31 18.05Q34.57 16.98 32.06 17.02Q29.63 17.02 27.94 18.39Q26.26 19.75 26.16 21.77Q26.09 23.43 26.94 24.65Q27.78 25.87 29.45 26.88Q31.12 27.89 33.53 28.9Q35.39 29.7 37.32 30.68Q39.26 31.66 40.87 32.96Q42.49 34.26 43.44 36.05Q44.39 37.84 44.27 40.28Q44.14 43.11 42.52 45.33Q40.9 47.54 38.08 48.77Q35.27 50 31.49 50Z"/></svg>
+        <span class="brand__name">Shivanirudh <span>S G</span></span>
+      </a>
+
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#toolkit">Toolkit</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--small btn--ghost nav__resume" href="Resume.pdf" download>Résumé <svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a>
+      </nav>
+
+      <div class="nav__tools">
+        <button class="palette-btn" id="palette-open" type="button" aria-label="Open command menu" aria-haspopup="dialog" hidden>
+          <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+          <span class="palette-btn__label">Search</span>
+          <kbd id="palette-kbd">Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="i i--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="i i--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero__ridges" id="ridges" aria-hidden="true"></canvas>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Open to collaborations · Bengaluru, India</p>
+          <h1 id="hero-title">I build machine learning that has to work <em>outside the notebook.</em></h1>
+          <p class="lead">
+            I’m Shivanirudh, a data scientist at J.P. Morgan building RAG and agentic GenAI systems.
+            Before that: an M.Tech in Computer Science (AI/ML) at IIIT Bangalore, an AI health-data tool at Everwell (a Microsoft Research India spinout), and client-facing ML at Mad Street Den.
+          </p>
+          <div class="cta">
+            <a class="btn btn--primary" href="#work">See my work <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="Resume.pdf" download>Download résumé <svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a>
+          </div>
+          <dl class="facts">
+            <div><dt>J.P. Morgan</dt><dd>data scientist, building RAG and GenAI systems</dd></div>
+            <div><dt>2 hospitals</dt><dd>piloted FillFast, my EMR data-entry tool</dd></div>
+            <div><dt>17 months</dt><dd>of client-facing ML at Mad Street Den</dd></div>
+          </dl>
+        </div>
+
+        <figure class="portrait">
+          <div class="portrait__frame">
+            <picture>
+              <source srcset="assets/img/shiva.webp" type="image/webp">
+              <img src="assets/img/shiva.jpg" width="960" height="1200" alt="Shivanirudh smiling in front of misty mountains and tea-covered hills" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+          <span class="chip chip--a"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Data Scientist · J.P. Morgan</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">01 — About</p>
+          <h2 id="about-title">Engineer by training, <em>researcher by habit.</em></h2>
+        </header>
+
+        <div class="about reveal">
+          <div class="about__text">
+            <p class="about__lead">I like problems where the model is the easy part: messy data, real users, and consequences when it’s wrong.</p>
+            <p>I’m a data scientist at J.P. Morgan, where I build RAG systems that help people find data across the organisation, and the agentic framework around them. I started there as a data analyst intern in January 2025 and became a data scientist that July, just as I finished my M.Tech in Computer Science (AI/ML) at IIIT Bangalore. Along the way I was a teaching assistant for the Machine Learning and Few Shot Learning courses.</p>
+            <p>Before that, I spent a year as a junior ML engineer at Mad Street Den (after interning there), building customised solutions for international clients across fashion, home appliances and cosmetics. In summer 2024 I interned at Everwell, where I plugged LLMs into Nikshay, India’s national tuberculosis platform, and built FillFast, a Chrome extension that cuts down manual data entry. We later wrote it up in a paper for Gates Open Research.</p>
+            <p>On the research side I’ve published on Bayesian uncertainty modelling, and I keep returning to reinforcement learning, from a safety-constrained Soft Actor-Critic variant to a controller for an artificial pancreas.</p>
+            <p>Off-screen I play basketball, run, swim, go on treks and read.</p>
+          </div>
+
+          <ol class="focus" aria-label="Focus areas">
+            <li>
+              <span class="focus__n">01</span>
+              <h3>LLMs, RAG &amp; agents</h3>
+              <p>Retrieval and agentic systems at J.P. Morgan; before that, Nikshay and FillFast in clinical workflows.</p>
+            </li>
+            <li>
+              <span class="focus__n">02</span>
+              <h3>Reinforcement learning</h3>
+              <p>Safety-aware control, from a constrained Soft Actor-Critic to an artificial-pancreas controller.</p>
+            </li>
+            <li>
+              <span class="focus__n">03</span>
+              <h3>Uncertainty modelling</h3>
+              <p>Bayesian approaches that tell you when a model doesn’t know. Published at IEEE IAICT 2022.</p>
+            </li>
+            <li>
+              <span class="focus__n">04</span>
+              <h3>Audio &amp; music ML</h3>
+              <p>Raaga.ai: recognising Carnatic raagas straight from audio.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== EXPERIENCE ============================== -->
+    <section class="section section--tint" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">02 — Experience &amp; education</p>
+          <h2 id="exp-title">Where I’ve built, <em>taught and studied.</em></h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl reveal" data-kind="work">
+            <p class="tl__when">Jul 2025 – Present</p>
+            <div class="tl__card">
+              <span class="badge badge--work">Work</span>
+              <h3>Data Scientist</h3>
+              <p class="tl__org">J.P. Morgan Chase &amp; Co.</p>
+              <ul>
+                <li>Building scalable retrieval-augmented generation (RAG) systems that help people discover data across the organisation.</li>
+                <li>Architected an agentic framework on top of those RAG systems to extend what they can do.</li>
+                <li>Built production-grade GenAI workflows that reduce cost to the company by $500K annually.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="study">
+            <p class="tl__when">Jul 2023 – Jul 2025</p>
+            <div class="tl__card">
+              <span class="badge badge--study">Education</span>
+              <h3>M.Tech, Computer Science &amp; Engineering <small>(AI/ML specialization)</small></h3>
+              <p class="tl__org">International Institute of Information Technology, Bangalore</p>
+              <ul>
+                <li>CGPA 3.66 / 4.0.</li>
+                <li>Coursework in Machine Learning, Reinforcement Learning, Few-shot Learning, Math for ML, Software Production Engineering and Enterprise Software Design.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="work">
+            <p class="tl__when">Jan – Jun 2025</p>
+            <div class="tl__card">
+              <span class="badge badge--work">Work</span>
+              <h3>Data Analyst Intern</h3>
+              <p class="tl__org">J.P. Morgan Chase &amp; Co.</p>
+              <ul>
+                <li>Analysed financial data to support existing operations and uncover new avenues of insight.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="teach">
+            <p class="tl__when">Jan – May 2025</p>
+            <div class="tl__card">
+              <span class="badge badge--teach">Teaching</span>
+              <h3>Teaching Assistant, Few Shot Learning</h3>
+              <p class="tl__org">IIIT Bangalore</p>
+              <ul>
+                <li>Ran evaluation and clarity sessions with students on Few Shot Learning topics.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="teach">
+            <p class="tl__when">Jul – Dec 2024</p>
+            <div class="tl__card">
+              <span class="badge badge--teach">Teaching</span>
+              <h3>Teaching Assistant, Machine Learning</h3>
+              <p class="tl__org">IIIT Bangalore</p>
+              <ul>
+                <li>Ran interactive teaching sessions with students on a range of Machine Learning topics.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="work">
+            <p class="tl__when">May – Jul 2024</p>
+            <div class="tl__card">
+              <span class="badge badge--work">Work</span>
+              <h3>Summer Intern</h3>
+              <p class="tl__org">Everwell <small>· spinout from Microsoft Research India</small></p>
+              <ul>
+                <li>Integrated LLMs into Nikshay, India’s national platform for tuberculosis, to help enrol and track patients.</li>
+                <li>Built a Chrome extension that extracts data from electronic medical records and pre-fills forms, improving efficiency. It became <a href="#fillfast">FillFast</a>, piloted at two hospitals in Bangalore.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="work">
+            <p class="tl__when">Jul 2022 – Jun 2023</p>
+            <div class="tl__card">
+              <span class="badge badge--work">Work</span>
+              <h3>Junior Machine Learning Engineer</h3>
+              <p class="tl__org">Mad Street Den</p>
+              <ul>
+                <li>Worked with international clients to develop customised ML solutions for their individual use cases.</li>
+                <li>Built data- and model-driven solutions spanning fashion, home appliances and cosmetics.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="work">
+            <p class="tl__when">Feb – Jun 2022</p>
+            <div class="tl__card">
+              <span class="badge badge--work">Work</span>
+              <h3>Machine Learning Intern</h3>
+              <p class="tl__org">Mad Street Den</p>
+              <ul>
+                <li>Worked with a retail client to support their e-commerce workflow.</li>
+                <li>First hands-on experience with real-world data, models and the thinking behind them.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl reveal" data-kind="study">
+            <p class="tl__when">Aug 2018 – Jun 2022</p>
+            <div class="tl__card">
+              <span class="badge badge--study">Education</span>
+              <h3>B.E., Computer Science &amp; Engineering</h3>
+              <p class="tl__org">SSN College of Engineering</p>
+              <ul>
+                <li>CGPA 9.408 / 10.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== WORK ============================== -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">03 — Selected work</p>
+          <h2 id="work-title">Things I’ve made, <em>and why they matter.</em></h2>
+        </header>
+
+        <div class="features">
+          <article class="feature reveal" id="fillfast" data-skills="python javascript llm">
+            <div class="feature__art" aria-hidden="true"><div class="art-stage"><svg viewBox="0 0 400 220" role="img" aria-label="A medical record on the left, with highlighted fields flowing into a form on the right" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect class="a-sheet" x="36" y="34" width="136" height="152" rx="12"/><rect class="a-mute" x="52" y="50" width="52" height="7" rx="3.5"/><rect class="a-mute" x="52" y="74" width="100" height="8" rx="4"/><rect class="a-hl" x="52" y="93" width="84" height="8" rx="4"/><rect class="a-mute" x="52" y="112" width="100" height="8" rx="4"/><rect class="a-hl" x="52" y="131" width="70" height="8" rx="4"/><rect class="a-hl" x="52" y="150" width="92" height="8" rx="4"/><rect class="a-mute" x="52" y="169" width="60" height="8" rx="4"/><path class="a-flow" d="M184,110 C204,110 206,110 224,110"/><path class="a-line" d="M218,102 L228,110 L218,118" fill="none"/><rect class="a-sheet" x="236" y="34" width="136" height="152" rx="12"/><rect class="a-mute" x="252" y="50" width="44" height="7" rx="3.5"/><rect class="a-field" x="252" y="70" width="104" height="22" rx="7"/><rect class="a-fill" x="257" y="77" width="62" height="8" rx="4"/><path class="a-line a-check" d="M342,81 l3.5,3.5 l7,-8" fill="none"/><rect class="a-field" x="252" y="100" width="104" height="22" rx="7"/><rect class="a-fill" x="257" y="107" width="48" height="8" rx="4"/><path class="a-line a-check" d="M342,111 l3.5,3.5 l7,-8" fill="none"/><rect class="a-field" x="252" y="130" width="104" height="22" rx="7"/><rect class="a-fill" x="257" y="137" width="74" height="8" rx="4"/><path class="a-line a-check" d="M342,141 l3.5,3.5 l7,-8" fill="none"/><rect class="a-field" x="252" y="160" width="104" height="22" rx="7"/><rect class="a-caret" x="259" y="165" width="2" height="12" rx="1"/></svg></div></div>
+            <div class="feature__body">
+              <p class="meta"><span>Everwell</span><span>Summer 2024</span></p>
+              <h3>FillFast</h3>
+              <p>An AI-powered Chrome extension that pulls data out of electronic medical records and pre-fills forms, cutting down manual data entry. Built during my internship, piloted at two hospitals in Bangalore, and written up with my Everwell colleagues in a paper for Gates Open Research.</p>
+              <ul class="tags"><li>Python</li><li>JavaScript</li><li>Chrome extension</li><li>LLMs</li><li>Health AI</li></ul>
+              <p class="links">
+                <a href="https://doi.org/10.21955/gatesopenres.1117195.1" target="_blank" rel="noopener noreferrer">Read the paper <svg class="i" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="feature reveal" id="genre" data-skills="python pytorch">
+            <div class="feature__art" aria-hidden="true"><div class="art-stage"><svg viewBox="0 0 400 220" role="img" aria-label="A wide prior distribution narrowing into a sharper posterior distribution" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="a-axis" d="M14,176 H386"/><path class="a-grid" d="M80,34 V176"/><path class="a-grid" d="M140,34 V176"/><path class="a-grid" d="M200,34 V176"/><path class="a-grid" d="M260,34 V176"/><path class="a-grid" d="M320,34 V176"/><path class="a-dash" d="M14,170.5 L18,169.8 L22,169 L26,168.1 L30,167.1 L34,166.1 L38,164.9 L42,163.7 L46,162.4 L50,161 L54,159.5 L58,158 L62,156.3 L66,154.6 L70,152.7 L74,150.8 L78,148.9 L82,146.9 L86,144.8 L90,142.7 L94,140.5 L98,138.4 L102,136.2 L106,134.1 L110,132 L114,130 L118,128 L122,126 L126,124.2 L130,122.5 L134,120.9 L138,119.4 L142,118.1 L146,117 L150,116 L154,115.2 L158,114.6 L162,114.2 L166,114 L170,114 L174,114.2 L178,114.6 L182,115.2 L186,116 L190,117 L194,118.1 L198,119.4 L202,120.9 L206,122.5 L210,124.2 L214,126 L218,128 L222,130 L226,132 L230,134.1 L234,136.2 L238,138.4 L242,140.5 L246,142.7 L250,144.8 L254,146.9 L258,148.9 L262,150.8 L266,152.7 L270,154.6 L274,156.3 L278,158 L282,159.5 L286,161 L290,162.4 L294,163.7 L298,164.9 L302,166.1 L306,167.1 L310,168.1 L314,169 L318,169.8 L322,170.5 L326,171.1 L330,171.7 L334,172.3 L338,172.8 L342,173.2 L346,173.6 L350,173.9 L354,174.2 L358,174.4 L362,174.7 L366,174.9 L370,175 L374,175.2 L378,175.3 L382,175.4 L386,175.5" fill="none"/><path class="a-area" d="M14,176 L18,176 L22,176 L26,176 L30,176 L34,176 L38,176 L42,176 L46,176 L50,176 L54,176 L58,176 L62,176 L66,176 L70,176 L74,176 L78,176 L82,176 L86,176 L90,176 L94,176 L98,176 L102,176 L106,176 L110,176 L114,176 L118,176 L122,175.9 L126,175.8 L130,175.7 L134,175.5 L138,175.2 L142,174.6 L146,173.7 L150,172.4 L154,170.5 L158,167.7 L162,164 L166,158.9 L170,152.5 L174,144.6 L178,135.1 L182,124.2 L186,112.2 L190,99.6 L194,87 L198,75.1 L202,64.8 L206,56.8 L210,51.7 L214,50 L218,51.7 L222,56.8 L226,64.8 L230,75.1 L234,87 L238,99.6 L242,112.2 L246,124.2 L250,135.1 L254,144.6 L258,152.5 L262,158.9 L266,164 L270,167.7 L274,170.5 L278,172.4 L282,173.7 L286,174.6 L290,175.2 L294,175.5 L298,175.7 L302,175.8 L306,175.9 L310,176 L314,176 L318,176 L322,176 L326,176 L330,176 L334,176 L338,176 L342,176 L346,176 L350,176 L354,176 L358,176 L362,176 L366,176 L370,176 L374,176 L378,176 L382,176 L386,176 L386,176 L14,176 Z"/><path class="a-line a-draw" d="M14,176 L18,176 L22,176 L26,176 L30,176 L34,176 L38,176 L42,176 L46,176 L50,176 L54,176 L58,176 L62,176 L66,176 L70,176 L74,176 L78,176 L82,176 L86,176 L90,176 L94,176 L98,176 L102,176 L106,176 L110,176 L114,176 L118,176 L122,175.9 L126,175.8 L130,175.7 L134,175.5 L138,175.2 L142,174.6 L146,173.7 L150,172.4 L154,170.5 L158,167.7 L162,164 L166,158.9 L170,152.5 L174,144.6 L178,135.1 L182,124.2 L186,112.2 L190,99.6 L194,87 L198,75.1 L202,64.8 L206,56.8 L210,51.7 L214,50 L218,51.7 L222,56.8 L226,64.8 L230,75.1 L234,87 L238,99.6 L242,112.2 L246,124.2 L250,135.1 L254,144.6 L258,152.5 L262,158.9 L266,164 L270,167.7 L274,170.5 L278,172.4 L282,173.7 L286,174.6 L290,175.2 L294,175.5 L298,175.7 L302,175.8 L306,175.9 L310,176 L314,176 L318,176 L322,176 L326,176 L330,176 L334,176 L338,176 L342,176 L346,176 L350,176 L354,176 L358,176 L362,176 L366,176 L370,176 L374,176 L378,176 L382,176 L386,176" fill="none"/><path class="a-dash" d="M214,176 V50"/><path class="a-line" d="M180,192 V198 H248 V192" fill="none"/></svg></div></div>
+            <div class="feature__body">
+              <p class="meta"><span>IEEE IAICT 2022</span><span>Publication</span></p>
+              <h3>Bayesian uncertainty for book-genre classification</h3>
+              <p>Co-authored research on using Bayesian methods to model a classifier’s uncertainty when predicting book genres, so a model can say how sure it is, not just what it thinks. Accepted to the IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology.</p>
+              <ul class="tags"><li>Python</li><li>PyTorch</li><li>Bayesian deep learning</li></ul>
+              <p class="links">
+                <a href="https://ieeexplore.ieee.org/document/9887417" target="_blank" rel="noopener noreferrer">Read the paper <svg class="i" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                <a href="https://github.com/Shivanirudh/GenreClassification" target="_blank" rel="noopener noreferrer">Code <svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="feature reveal" id="pancreas" data-skills="python">
+            <div class="feature__art" aria-hidden="true"><div class="art-stage"><svg viewBox="0 0 400 220" role="img" aria-label="A glucose trace overshooting, then settling inside a target band as control actions are applied" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect class="a-band" x="14" y="92" width="372" height="40" rx="6"/><path class="a-grid" d="M14,64 H386 M14,160 H386"/><path class="a-line a-draw" d="M14,102.4 L18,102.9 L22,102.4 L26,100.5 L30,97.2 L34,93 L38,88.3 L42,83.7 L46,79.6 L50,75.9 L54,72.3 L58,68.5 L62,64.2 L66,59.4 L70,54.5 L74,50 L78,46.7 L82,45 L86,45 L90,46.4 L94,48.9 L98,51.8 L102,54.8 L106,57.9 L110,61.1 L114,64.7 L118,69.1 L122,74.3 L126,80.2 L130,86.2 L134,91.8 L138,96.7 L142,100.6 L146,103.7 L150,106.2 L154,108.6 L158,111.2 L162,114.2 L166,117.5 L170,120.6 L174,123.3 L178,125.2 L182,126.4 L186,127.1 L190,127.6 L194,128.1 L198,128.9 L202,130 L206,131 L210,131.7 L214,131.7 L218,131 L222,129.6 L226,127.8 L230,126 L234,124.4 L238,123.2 L242,122.4 L246,121.7 L250,120.9 L254,119.7 L258,118.3 L262,116.6 L266,115 L270,113.8 L274,113 L278,112.7 L282,112.8 L286,112.9 L290,112.9 L294,112.7 L298,112.2 L302,111.6 L306,111.1 L310,110.9 L314,111 L318,111.5 L322,112 L326,112.4 L330,112.6 L334,112.5 L338,112.2 L342,111.9 L346,111.6 L350,111.6 L354,111.7 L358,112 L362,112.3 L366,112.5 L370,112.5 L374,112.3 L378,112 L382,111.8 L386,111.6" fill="none"/><path class="a-tick" d="M73.5,196 V179.6"/><circle class="a-dot" cx="73.5" cy="179.6" r="3.4"/><path class="a-tick" d="M125.6,196 V181"/><circle class="a-dot" cx="125.6" cy="181" r="3.4"/><path class="a-tick" d="M188.8,196 V182.7"/><circle class="a-dot" cx="188.8" cy="182.7" r="3.4"/><path class="a-tick" d="M244.6,196 V184.2"/><circle class="a-dot" cx="244.6" cy="184.2" r="3.4"/><path class="a-tick" d="M304.2,196 V185.8"/><circle class="a-dot" cx="304.2" cy="185.8" r="3.4"/></svg></div></div>
+            <div class="feature__body">
+              <p class="meta"><span>IIIT Bangalore</span><span>Course project · 2024</span></p>
+              <h3>Reinforcement learning for an artificial pancreas</h3>
+              <p>An RL-based control algorithm for an artificial-pancreas device, and exploring dynamic control strategies that maximise comfort for the person wearing it.</p>
+              <ul class="tags"><li>Python</li><li>Reinforcement learning</li><li>Control</li></ul>
+            </div>
+          </article>
+
+          <article class="feature reveal" id="raaga">
+            <div class="feature__art">
+              <div class="art-stage" id="raaga-stage">
+                <svg viewBox="0 0 400 220" role="img" aria-label="An audio waveform above the seven swaras of Carnatic music" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect class="a-bar" style="--i:0" x="22" y="95.6" width="3.2" height="8.8" rx="1.6"/><rect class="a-bar" style="--i:1" x="28.4" y="92" width="3.2" height="16" rx="1.6"/><rect class="a-bar" style="--i:2" x="34.7" y="84" width="3.2" height="32" rx="1.6"/><rect class="a-bar" style="--i:3" x="41" y="86.5" width="3.2" height="27" rx="1.6"/><rect class="a-bar" style="--i:4" x="47.4" y="83.1" width="3.2" height="33.8" rx="1.6"/><rect class="a-bar" style="--i:5" x="53.8" y="88.2" width="3.2" height="23.6" rx="1.6"/><rect class="a-bar" style="--i:6" x="60.1" y="94.5" width="3.2" height="11" rx="1.6"/><rect class="a-bar" style="--i:7" x="66.4" y="93.2" width="3.2" height="13.5" rx="1.6"/><rect class="a-bar" style="--i:8" x="72.8" y="83.7" width="3.2" height="32.7" rx="1.6"/><rect class="a-bar" style="--i:9" x="79.2" y="87.5" width="3.2" height="25.1" rx="1.6"/><rect class="a-bar" style="--i:10" x="85.5" y="86" width="3.2" height="27.9" rx="1.6"/><rect class="a-bar" style="--i:11" x="91.8" y="92.5" width="3.2" height="14.9" rx="1.6"/><rect class="a-bar" style="--i:12" x="98.2" y="84.2" width="3.2" height="31.7" rx="1.6"/><rect class="a-bar" style="--i:13" x="104.5" y="71.3" width="3.2" height="57.5" rx="1.6"/><rect class="a-bar" style="--i:14" x="110.9" y="77" width="3.2" height="46" rx="1.6"/><rect class="a-bar" style="--i:15" x="117.2" y="76" width="3.2" height="48" rx="1.6"/><rect class="a-bar" style="--i:16" x="123.6" y="74.9" width="3.2" height="50.2" rx="1.6"/><rect class="a-bar" style="--i:17" x="129.9" y="78" width="3.2" height="44" rx="1.6"/><rect class="a-bar" style="--i:18" x="136.3" y="92.4" width="3.2" height="15.2" rx="1.6"/><rect class="a-bar" style="--i:19" x="142.6" y="85" width="3.2" height="30" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:20" x="149" y="91.6" width="3.2" height="16.9" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:21" x="155.3" y="79" width="3.2" height="42.1" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:22" x="161.7" y="87.2" width="3.2" height="25.7" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:23" x="168" y="86.8" width="3.2" height="26.3" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:24" x="174.4" y="79.9" width="3.2" height="40.3" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:25" x="180.8" y="74" width="3.2" height="52" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:26" x="187.1" y="69.5" width="3.2" height="60.9" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:27" x="193.4" y="65.1" width="3.2" height="69.8" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:28" x="199.8" y="84.3" width="3.2" height="31.4" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:29" x="206.1" y="87.5" width="3.2" height="24.9" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:30" x="212.5" y="90.7" width="3.2" height="18.7" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:31" x="218.8" y="81.3" width="3.2" height="37.3" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:32" x="225.2" y="84.8" width="3.2" height="30.3" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:33" x="231.5" y="82.4" width="3.2" height="35.2" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:34" x="237.9" y="91.5" width="3.2" height="17.1" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:35" x="244.2" y="82.8" width="3.2" height="34.3" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:36" x="250.6" y="67.8" width="3.2" height="64.5" rx="1.6"/><rect class="a-bar a-bar--hl" style="--i:37" x="256.9" y="69" width="3.2" height="62" rx="1.6"/><rect class="a-bar" style="--i:38" x="263.3" y="73.2" width="3.2" height="53.6" rx="1.6"/><rect class="a-bar" style="--i:39" x="269.6" y="75.7" width="3.2" height="48.6" rx="1.6"/><rect class="a-bar" style="--i:40" x="276" y="86.9" width="3.2" height="26.1" rx="1.6"/><rect class="a-bar" style="--i:41" x="282.3" y="89.7" width="3.2" height="20.6" rx="1.6"/><rect class="a-bar" style="--i:42" x="288.7" y="91.3" width="3.2" height="17.4" rx="1.6"/><rect class="a-bar" style="--i:43" x="295.1" y="88.6" width="3.2" height="22.8" rx="1.6"/><rect class="a-bar" style="--i:44" x="301.4" y="85.5" width="3.2" height="29" rx="1.6"/><rect class="a-bar" style="--i:45" x="307.8" y="92.2" width="3.2" height="15.6" rx="1.6"/><rect class="a-bar" style="--i:46" x="314.1" y="85.4" width="3.2" height="29.1" rx="1.6"/><rect class="a-bar" style="--i:47" x="320.4" y="74.8" width="3.2" height="50.4" rx="1.6"/><rect class="a-bar" style="--i:48" x="326.8" y="73.6" width="3.2" height="52.7" rx="1.6"/><rect class="a-bar" style="--i:49" x="333.1" y="79.7" width="3.2" height="40.7" rx="1.6"/><rect class="a-bar" style="--i:50" x="339.5" y="76.2" width="3.2" height="47.5" rx="1.6"/><rect class="a-bar" style="--i:51" x="345.8" y="91.9" width="3.2" height="16.2" rx="1.6"/><rect class="a-bar" style="--i:52" x="352.2" y="95.3" width="3.2" height="9.5" rx="1.6"/><rect class="a-bar" style="--i:53" x="358.5" y="95.5" width="3.2" height="9.1" rx="1.6"/><rect class="a-bar" style="--i:54" x="364.9" y="88.5" width="3.2" height="23" rx="1.6"/><rect class="a-bar" style="--i:55" x="371.2" y="92.7" width="3.2" height="14.5" rx="1.6"/><rect class="a-bar" style="--i:56" x="377.6" y="92.9" width="3.2" height="14.1" rx="1.6"/><rect class="a-bar" style="--i:57" x="383.9" y="94" width="3.2" height="12" rx="1.6"/><circle class="a-dot a-dot--on" data-swara="0" cx="46" cy="174" r="5"/><text class="a-label" x="46" y="198" text-anchor="middle">Sa</text><circle class="a-dot" data-swara="1" cx="97.5" cy="174" r="3.6"/><text class="a-label" x="97.5" y="198" text-anchor="middle">Ri</text><circle class="a-dot a-dot--on" data-swara="2" cx="149" cy="174" r="5"/><text class="a-label" x="149" y="198" text-anchor="middle">Ga</text><circle class="a-dot" data-swara="3" cx="200.5" cy="174" r="3.6"/><text class="a-label" x="200.5" y="198" text-anchor="middle">Ma</text><circle class="a-dot a-dot--on" data-swara="4" cx="252" cy="174" r="5"/><text class="a-label" x="252" y="198" text-anchor="middle">Pa</text><circle class="a-dot" data-swara="5" cx="303.5" cy="174" r="3.6"/><text class="a-label" x="303.5" y="198" text-anchor="middle">Dha</text><circle class="a-dot" data-swara="6" cx="355" cy="174" r="3.6"/><text class="a-label" x="355" y="198" text-anchor="middle">Ni</text></svg>
+                <div class="swaras js-only" role="group" aria-label="The seven swaras. Press one to hear it.">
+                  <button type="button" class="swara-btn" data-swara="0" style="--x:11.500%" aria-label="Play Sa"></button>
+                  <button type="button" class="swara-btn" data-swara="1" style="--x:24.375%" aria-label="Play Ri"></button>
+                  <button type="button" class="swara-btn" data-swara="2" style="--x:37.250%" aria-label="Play Ga"></button>
+                  <button type="button" class="swara-btn" data-swara="3" style="--x:50.125%" aria-label="Play Ma"></button>
+                  <button type="button" class="swara-btn" data-swara="4" style="--x:63.000%" aria-label="Play Pa"></button>
+                  <button type="button" class="swara-btn" data-swara="5" style="--x:75.875%" aria-label="Play Dha"></button>
+                  <button type="button" class="swara-btn" data-swara="6" style="--x:88.750%" aria-label="Play Ni"></button>
+                </div>
+                <span class="art-hint js-only" aria-hidden="true">tap the swaras</span>
+              </div>
+            </div>
+            <div class="feature__body">
+              <p class="meta"><span>Zense · IIIT-B’s open-source club</span><span>Aug 2024 – May 2025</span></p>
+              <h3>Raaga.ai</h3>
+              <p>A deep-learning model that listens to a piece of Carnatic music and identifies its raaga from the audio alone. Where my interests in ML and music meet. Tap the swaras above to hear them in Shankarabharanam, tuned in just intonation.</p>
+              <ul class="tags"><li>Deep learning</li><li>Audio</li><li>Carnatic music</li></ul>
+              <p class="links js-only">
+                <button type="button" class="linkbtn" id="play-scale"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg> <span>Hear the scale</span></button>
+                <button type="button" class="linkbtn" id="drone-toggle" aria-pressed="false"><span>Drone: off</span></button>
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="more">
+          <div class="more__head reveal">
+            <h3>More projects</h3>
+            <div class="filters" role="group" aria-label="Filter projects">
+              <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter" data-filter="ml" aria-pressed="false">ML &amp; AI</button>
+              <button type="button" class="filter" data-filter="web" aria-pressed="false">Web &amp; systems</button>
+            </div>
+          </div>
+
+          <ul class="grid" id="project-grid">
+            <li class="card reveal" id="sac" data-skills="python" data-cat="ml">
+              <p class="meta"><span>Apr 2024</span><span>Course project</span></p>
+              <h4>Soft Actor-Critic variation</h4>
+              <p>Combines Soft Actor-Critic with safety constraints and domain knowledge, and shows promise for a more robust algorithm on the Pendulum environment.</p>
+              <ul class="tags"><li>Python</li><li>RL</li></ul>
+              <p class="links"><a href="https://github.com/Shivanirudh/SAC-variant" target="_blank" rel="noopener noreferrer">Code <svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a></p>
+            </li>
+            <li class="card reveal" id="autoprompt" data-skills="python llm" data-cat="ml">
+              <p class="meta"><span>Mar 2024</span><span>Personal</span></p>
+              <h4>Auto Prompt Generator</h4>
+              <p>A deep-learning model that generates prompts for a task and refines them from feedback, using ChatGPT as a black box to learn from.</p>
+              <ul class="tags"><li>Python</li><li>Deep learning</li><li>LLMs</li></ul>
+            </li>
+            <li class="card reveal" id="gitgaming" data-skills="python flask react actions" data-cat="web">
+              <p class="meta"><span>Nov 2023</span><span>Course project</span></p>
+              <h4>Gitgaming</h4>
+              <p>A web app built on DevOps principles that simulates games like Minesweeper and Flappy Bird. Flask backend, React frontend, and CI/CD through GitHub Actions.</p>
+              <ul class="tags"><li>Python</li><li>Flask</li><li>React</li><li>GitHub Actions</li></ul>
+              <p class="links">
+                <a href="https://github.com/Shivanirudh/gitgaming_frontend" target="_blank" rel="noopener noreferrer">Frontend <svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a>
+                <a href="https://github.com/Shivanirudh/gitgaming_backend" target="_blank" rel="noopener noreferrer">Backend <svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a>
+              </p>
+            </li>
+            <li class="card reveal" id="ufp" data-skills="java springboot react" data-cat="web">
+              <p class="meta"><span>Nov 2023</span><span>Course project</span></p>
+              <h4>University Finance Portal</h4>
+              <p>A web application that simulates faculty logging in and carrying out financial transactions, built with Spring Boot and React.</p>
+              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>React</li></ul>
+              <p class="links"><a href="https://github.com/Shivanirudh/University-Finance-Portal" target="_blank" rel="noopener noreferrer">Code <svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a></p>
+            </li>
+            <li class="card reveal" id="flightdelay" data-skills="python sklearn" data-cat="ml">
+              <p class="meta"><span>Jul 2020</span><span>Personal</span></p>
+              <h4>Flight Delay Prediction</h4>
+              <p>Predicts whether a flight will be delayed and by how much, comparing a range of classifier and regressor models on both tasks.</p>
+              <ul class="tags"><li>Python</li><li>scikit-learn</li></ul>
+              <p class="links"><a href="https://github.com/Shivanirudh/FlightDelayPrediction" target="_blank" rel="noopener noreferrer">Code <svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a></p>
+            </li>
+            <li class="card reveal" id="voiceapp" data-skills="python" data-cat="ml">
+              <p class="meta"><span>May – Jul 2020</span><span>Personal</span></p>
+              <h4>Voice App Launcher</h4>
+              <p>An app launcher you talk to: it converts speech to text and starts the application you ask for.</p>
+              <ul class="tags"><li>Python</li><li>Speech-to-text</li></ul>
+            </li>
+            <li class="card reveal" id="interpreter" data-skills="cpp" data-cat="web">
+              <p class="meta"><span>Jan – Feb 2018</span><span>Personal</span></p>
+              <h4>Interpreter</h4>
+              <p>A basic interpreter for a language I designed myself, written in C++.</p>
+              <ul class="tags"><li>C++</li><li>Language design</li></ul>
+            </li>
+            <li class="card card--cta reveal">
+              <h4>There’s more where that came from.</h4>
+              <p>Smaller experiments, course work and works-in-progress live on GitHub.</p>
+              <a class="btn btn--primary btn--small" href="https://github.com/Shivanirudh" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg> Browse GitHub</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== RESEARCH ============================== -->
+    <section class="section section--tint" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">04 — Research &amp; learning</p>
+          <h2 id="research-title">Papers, <em>courses</em> and the community.</h2>
+        </header>
+
+        <div class="demo js-only reveal" id="bayes-demo">
+          <div class="demo__intro">
+            <p class="kicker">Try it</p>
+            <h3>Uncertainty should shrink as evidence arrives</h3>
+            <p>A toy illustration of the intuition behind my Bayesian paper. The model starts with a vague belief about a hidden number (dashed). Every observation you add, by clicking the plot or pressing the button, updates it into a sharper belief (green). It should never be more confident than the evidence allows.</p>
+          </div>
+          <div class="demo__plot" id="bayes-plot">
+            <svg id="bayes-svg" role="img" aria-label="Plot of the model's belief about a hidden value"></svg>
+          </div>
+          <dl class="demo__read">
+            <div><dt>Observations</dt><dd id="bd-n">0</dd></div>
+            <div><dt>Best guess</dt><dd id="bd-mean">0.00</dd></div>
+            <div><dt>95% range</dt><dd id="bd-range">-4.9 to 4.9</dd></div>
+          </dl>
+          <p class="demo__msg" id="bd-msg" aria-live="polite"></p>
+          <div class="demo__controls">
+            <button class="btn btn--primary btn--small" id="bd-add" type="button">Add an observation</button>
+            <button class="btn btn--ghost btn--small" id="bd-add10" type="button">Add 10</button>
+            <label class="demo__slider" for="bd-sigma">
+              <span>Observation noise <output id="bd-sigma-out" for="bd-sigma">1.0</output></span>
+              <input id="bd-sigma" type="range" min="0.4" max="2.5" step="0.1" value="1">
+            </label>
+            <button class="btn btn--ghost btn--small" id="bd-reveal" type="button" aria-pressed="false">Reveal hidden value</button>
+            <button class="btn btn--ghost btn--small" id="bd-reset" type="button">Reset</button>
+          </div>
+        </div>
+
+        <div class="trio">
+          <div class="panel reveal">
+            <h3>Publications</h3>
+            <ul class="plain">
+              <li>
+                <p class="plain__title"><a href="https://ieeexplore.ieee.org/document/9887417" target="_blank" rel="noopener noreferrer">Exploring Bayesian Uncertainty Modeling for Book Genre Classification</a></p>
+                <p class="plain__meta">IEEE IAICT 2022 · June 2022 · Accepted</p>
+              </li>
+              <li>
+                <p class="plain__title"><a href="https://doi.org/10.21955/gatesopenres.1117195.1" target="_blank" rel="noopener noreferrer">Using Large Language Models to Streamline Health Data Entry</a></p>
+                <p class="plain__meta">Gates Open Research · May 2025 · Co-author · Not peer reviewed</p>
+              </li>
+            </ul>
+            <h3 class="panel__sub">Community</h3>
+            <ul class="plain">
+              <li>
+                <p class="plain__title">Member, Zense</p>
+                <p class="plain__meta">IIIT Bangalore’s open-source club · Aug 2024 – May 2025. Worked on Raaga.ai.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h3>Certifications</h3>
+            <ul class="plain">
+              <li><p class="plain__title">Deep Learning Specialization</p><p class="plain__meta">Coursera</p></li>
+              <li><p class="plain__title">TensorFlow Specialization</p><p class="plain__meta">Coursera</p></li>
+              <li><p class="plain__title">Basics of Machine Learning</p><p class="plain__meta">Google</p></li>
+              <li><p class="plain__title">Applied Natural Language Processing</p><p class="plain__meta">NPTEL</p></li>
+              <li><p class="plain__title">Data Analytics with Python</p><p class="plain__meta">NPTEL</p></li>
+              <li><p class="plain__title">Getting Started with Competitive Programming</p><p class="plain__meta">NPTEL</p></li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h3>Relevant coursework</h3>
+            <ul class="pills">
+              <li>Machine Learning</li>
+              <li>Reinforcement Learning</li>
+              <li>Few-shot Learning</li>
+              <li>Math for Machine Learning</li>
+              <li>Data Structures &amp; Algorithms</li>
+              <li>Software Systems</li>
+              <li>Software Production Engineering</li>
+              <li>Enterprise Software Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TOOLKIT ============================== -->
+    <section class="section" id="toolkit" aria-labelledby="toolkit-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">05 — Toolkit</p>
+          <h2 id="toolkit-title">What I reach for</h2>
+        </header>
+
+        <div class="stack reveal">
+          <div class="stack__group">
+            <h3>Languages</h3>
+            <ul class="pills">
+              <li data-skill="python">Python</li><li data-skill="cpp">C++</li><li data-skill="c">C</li><li data-skill="java">Java</li><li data-skill="javascript">JavaScript</li><li data-skill="bash">Bash</li><li data-skill="r">R</li><li data-skill="scala">Scala</li><li data-skill="htmlcss">HTML &amp; CSS</li>
+            </ul>
+          </div>
+          <div class="stack__group">
+            <h3>ML &amp; data</h3>
+            <ul class="pills">
+              <li data-skill="pytorch">PyTorch</li><li data-skill="tensorflow">TensorFlow</li><li data-skill="keras">Keras</li><li data-skill="sklearn">scikit-learn</li><li data-skill="opencv">OpenCV</li><li data-skill="numpy">NumPy</li><li data-skill="pandas">pandas</li><li data-skill="spark">Spark / PySpark</li><li data-skill="hadoop">Hadoop</li><li data-skill="h2o">H2O.ai</li>
+            </ul>
+          </div>
+          <div class="stack__group">
+            <h3>GenAI</h3>
+            <ul class="pills">
+              <li data-skill="llm">LLMs</li><li data-skill="rag" data-note="I build these day to day at J.P. Morgan rather than in a project on this page.">RAG</li><li data-skill="agents" data-note="I build these day to day at J.P. Morgan rather than in a project on this page.">Agentic workflows</li>
+            </ul>
+          </div>
+          <div class="stack__group">
+            <h3>Web &amp; tooling</h3>
+            <ul class="pills">
+              <li data-skill="flask">Flask</li><li data-skill="react">React</li><li data-skill="springboot">Spring Boot</li><li data-skill="git">Git</li><li data-skill="actions">GitHub Actions</li><li data-skill="jenkins">Jenkins</li><li data-skill="linux">Linux</li><li data-skill="jupyter">Jupyter</li><li data-skill="neo4j">Neo4j</li><li data-skill="d3">D3</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="skillmap js-only reveal" id="skillmap">
+          <div class="skillmap__out" id="skillmap-out" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact__card reveal">
+          <p class="kicker">06 — Contact</p>
+          <h2 id="contact-title">Let’s build something <em>that holds up.</em></h2>
+          <p class="contact__lead">I’m open to project collaborations and open-source contributions, and always happy to talk research, ML, RL, basketball, endurance sports.</p>
+
+          <div class="contact__actions">
+            <a class="btn btn--primary btn--big" href="mailto:shivanirudh2001@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg> shivanirudh2001@gmail.com</a>
+            <button class="btn btn--ghost btn--big" type="button" id="copy-email" data-email="shivanirudh2001@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg> <span>Copy email</span></button>
+          </div>
+          <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+
+          <ul class="socials">
+            <li><a href="https://github.com/Shivanirudh" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/shivanirudh-s-g/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a></li>
+            <li><a href="https://x.com/shivanirudh4" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg> X</a></li>
+            <li><a href="Resume.pdf" download><svg class="i" aria-hidden="true"><use href="#i-down"/></svg> Résumé (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year">2026</span> Shivanirudh S G</p>
+      <p class="footer__note">Built with plain HTML, CSS and JS. No frameworks, no trackers.<span class="footer__tip js-only" id="footer-tip" hidden> Tip: press <kbd id="footer-kbd">Ctrl K</kbd> to jump anywhere.</span></p>
+      <a href="#top" class="footer__top">Back to top <svg class="i" aria-hidden="true" style="transform:rotate(-90deg)"><use href="#i-arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog class="palette" id="palette" aria-label="Command menu">
+    <div class="palette__box">
+      <div class="palette__search">
+        <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="palette-input" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="Search sections, projects, skills and actions" placeholder="Search or jump to…" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="palette__list" id="palette-list" role="listbox" aria-label="Results"></ul>
+      <p class="palette__empty" id="palette-empty" hidden>No matches. Try “python”, “paper” or “theme”.</p>
+      <p class="palette__foot" aria-hidden="true"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> select</span><span><kbd>Esc</kbd> close</span></p>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/ridges.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/skills.js" defer></script>
+  <script src="assets/js/bayes.js" defer></script>
+  <script src="assets/js/swaras.js" defer></script>
+  <script src="assets/js/palette.js" defer></script>
+</body>
+</html>
