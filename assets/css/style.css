@@ -236,9 +236,6 @@ section[id], article[id] { scroll-margin-top: calc(var(--nav-h) + 12px); }
 }
 .chip .i { width: 1em; height: 1em; color: var(--accent); }
 .chip--a { left: -2.25rem; top: 14%; animation: float 7s ease-in-out infinite; }
-.chip--b { right: -1.5rem; bottom: 9%; transition: transform .25s var(--ease), border-color .25s; animation: float 8s ease-in-out -3s infinite; }
-.chip--b:hover { border-color: var(--accent); }
-html:not(.js) .chip--b { display: none; }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
 
 @media (max-width: 920px) {
@@ -246,7 +243,6 @@ html:not(.js) .chip--b { display: none; }
   .hero__grid { grid-template-columns: 1fr; }
   .portrait { order: -1; width: min(72%, 320px); justify-self: start; margin-left: 14px; }
   .chip--a { left: auto; right: -1rem; top: 6%; }
-  .chip--b { right: auto; left: -1rem; bottom: 6%; }
 }
 @media (max-width: 560px) {
   .eyebrow { font-size: .82rem; letter-spacing: .04em; padding: .5rem .8rem; }
@@ -254,7 +250,6 @@ html:not(.js) .chip--b { display: none; }
   .facts > div { display: grid; grid-template-columns: 9.5rem 1fr; gap: .75rem; align-items: baseline; }
   .facts dt { margin: 0; font-size: 1.1rem; }
   .chip { font-size: .8rem; padding: .5rem .8rem; }
-  .chip--b { display: none; }
 }
 
 /* ---------- Sections ------------------------------------------------------- */
@@ -403,32 +398,9 @@ html:not(.js) .chip--b { display: none; }
 @media (max-width: 980px) { .trio { grid-template-columns: 1fr; } }
 
 /* Toolkit */
-.stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 2.5rem; }
+.stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 2.5rem; }
 .stack__group h3 { font: 400 .95rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
 @media (max-width: 900px) { .stack { grid-template-columns: 1fr; } }
-
-/* The game */
-.game { margin-top: clamp(3rem, 7vw, 5rem); background: var(--surface); border: 1.5px dashed var(--line-strong); border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 2.25rem); }
-.game[hidden] { display: none; }
-.game__head { display: flex; justify-content: space-between; gap: 1.5rem; align-items: flex-start; margin-bottom: 1.5rem; }
-.game__head h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: .6rem; }
-.game__head p { margin: 0; color: var(--ink-2); max-width: 58ch; }
-.game__head .kicker { margin-bottom: .8rem; }
-.game__score { flex: none; font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1; font-weight: 500; color: var(--accent); white-space: nowrap; }
-.game__of { font-size: .45em; color: var(--muted); margin-left: .25em; font-family: var(--font-mono); }
-.game__board { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.25rem; }
-.gchip {
-  font: 500 .98rem/1 var(--font-body); padding: .7rem 1rem; border-radius: 999px;
-  border: 1.5px solid var(--line-strong); background: var(--bg); color: var(--ink); cursor: pointer;
-  transition: transform .2s var(--ease), border-color .2s, background-color .25s, color .25s;
-}
-.gchip:hover:not([disabled]) { transform: translateY(-2px); border-color: var(--accent); }
-.gchip.is-found { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); cursor: default; }
-.gchip.is-found::after { content: " ✓"; }
-.gchip.is-wrong { border-color: var(--warm); color: var(--warm); animation: shake .4s; }
-.gchip.is-missed { border-style: dashed; border-color: var(--accent); color: var(--accent); }
-@keyframes shake { 20%, 60% { transform: translateX(-4px); } 40%, 80% { transform: translateX(4px); } }
-.game__msg { min-height: 1.6em; margin: 0 0 1.1rem; font-weight: 500; color: var(--ink-2); }
 
 /* Contact */
 .contact { padding-top: clamp(2rem, 5vw, 4rem); }
@@ -478,7 +450,7 @@ html:not(.js) .chip--b { display: none; }
 
 /* ---------- Print ---------------------------------------------------------- */
 @media print {
-  .nav, .hero__ridges, .chip, .game, .skip, .filters, #theme-toggle, .footer__top, .cta, .palette, .toast, .demo, .swaras, .art-hint, .skillmap, .footer__tip { display: none !important; }
+  .nav, .hero__ridges, .chip, .skip, .filters, #theme-toggle, .footer__top, .cta, .palette, .toast, .demo, .swaras, .art-hint, .skillmap, .footer__tip { display: none !important; }
   html, body { background: #fff !important; color: #000 !important; }
   .js .reveal { opacity: 1 !important; transform: none !important; }
   .section { padding: 1.5rem 0; }
@@ -493,7 +465,7 @@ html:not(.js) .chip--b { display: none; }
    Interactive extras: skill map, Bayesian demo, swaras, command palette
    ========================================================================== */
 html:not(.js) .js-only { display: none !important; }
-.demo, .game, li[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
+.demo, li[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
 
 kbd {
   font: 400 .8rem/1 var(--font-mono); padding: .24rem .42rem; color: var(--muted);

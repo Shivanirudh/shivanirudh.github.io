@@ -57,7 +57,6 @@
       { label: 'Send an email', kw: 'contact mail hire', run: function () { window.location.href = 'mailto:' + EMAIL; } },
       { label: 'Try the Bayesian demo', kw: 'uncertainty posterior research interactive', run: function () { Site.goToSection('bayes-demo'); } },
       { label: 'Hear the Raaga.ai scale', hint: 'Shankarabharanam', kw: 'music audio sound carnatic swara play', run: function () { Site.goToProject('raaga'); if (Site.playScale) Site.playScale(); } },
-      { label: 'Play “Pokémon or package?”', kw: 'game easter egg recruiter', run: function () { Site.goToSection('game'); } },
       { label: 'Open GitHub', hint: 'github.com/Shivanirudh', kw: 'code repositories', run: ext('https://github.com/Shivanirudh') },
       { label: 'Open LinkedIn', kw: 'profile network', run: ext('https://www.linkedin.com/in/shivanirudh-s-g/') },
       { label: 'Open X', kw: 'twitter', run: ext('https://x.com/shivanirudh4') }

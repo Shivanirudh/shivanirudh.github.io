@@ -8,7 +8,7 @@ index.html              all page content (edit text here)
 404.html                custom "not found" page
 Resume.pdf              downloadable résumé (replace the file, keep the name)
 assets/css/style.css    all styling; colours/fonts are tokens at the top
-assets/js/main.js       theme toggle, nav, filters, copy-email, Pokémon game,
+assets/js/main.js       theme toggle, nav, filters, copy-email,
                         and the small shared `Site` helper the other scripts use
 assets/js/ridges.js     animated ridgeline hero background
 assets/js/skills.js     skill → project links (Toolkit)
@@ -62,19 +62,19 @@ Everything lives in `index.html`, one `<section>` per part of the page:
 | Experience     | `#experience` | one `<li class="tl">` per role / degree (newest first) |
 | Work           | `#work`       | `<article class="feature">` (big) and `<li class="card">` (small) |
 | Research       | `#research`   | publications, certifications, coursework               |
-| Toolkit        | `#toolkit`    | skill pills; the game's word lists are in `main.js`    |
+| Toolkit        | `#toolkit`    | skill pills (`data-skill`), grouped by theme           |
 | Contact        | `#contact`    | email, social links                                    |
 
 - **Add a small project:** copy a `<li class="card reveal" id="…" data-skills="python"
   data-cat="ml">…</li>`. `data-cat` is `ml` or `web` and drives the filter buttons;
   `id` makes it reachable from the palette and the skill map; `data-skills` links it
   to the toolkit.
-- **Change the Pokémon game:** edit the `POKEMON` and `REAL` arrays near the
-  bottom of `assets/js/main.js`. If you change how many Pokémon there are, also
-  update the `/ 7` in `index.html` and the text above the game.
+- **Add a skill pill:** add `<li data-skill="key">Label</li>` to a group in `#toolkit`.
+  For a skill that is used at work but not in any project on the page, add
+  `data-note="…"` and that sentence is shown instead of a project list.
 - **Re-theme:** change the colour variables in `:root` / `[data-theme="dark"]`
   at the top of `assets/css/style.css`.
-- **Update the date on your M.Tech entry** (Experience section) when it changes.
+- **Keep the timeline current:** each role/degree is one `<li class="tl">` in `#experience`, newest first.
 
 ## Deploying on GitHub Pages
 

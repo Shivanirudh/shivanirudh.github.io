@@ -37,7 +37,7 @@
     p.appendChild(strong);
     p.appendChild(document.createTextNode(hits.length
       ? ' · used in ' + hits.length + (hits.length === 1 ? ' project' : ' projects')
-      : ' · not used in a project on this page, but I’m happy to talk about it'));
+      : ' · ' + (buttons[key].getAttribute('data-note') || 'not used in a project on this page, but I’m happy to talk about it')));
     out.appendChild(p);
 
     if (!hits.length) return;
@@ -69,6 +69,7 @@
     b.className = 'pill';
     b.textContent = label;
     b.setAttribute('data-label', label);
+    if (li.getAttribute('data-note')) b.setAttribute('data-note', li.getAttribute('data-note'));
     b.setAttribute('aria-pressed', 'false');
     li.textContent = '';
     li.classList.add('has-btn');
